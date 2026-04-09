@@ -1,0 +1,50 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    height: 40px;
+}
+
+img{
+    display: inline-block;
+    width: 200px;
+    margin-top: -40px;
+    height: 150px;
+}
+
+header>a{
+   float: right; 
+   text-align: right;
+   margin: 15px;   
+   text-decoration: none;
+   color: rgb(0, 134, 158);
+   font-size: 25px;
+
+}
+
+header>a:hover{
+    background-color: aqua;
+    transition: 0.5s;
+}
+
+main{
+    margin: 0px -8px;
+    width: auto;
+    height: 500px;
+    background-image: url(Copilot_20260408_192843.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: scroll;
+    background-size: cover;
+    color: rgb(33, 141, 208);
+}
+
+#TituloDeFundo>h1{
+    padding-top: 50px;
+    margin-left: 200px;
+    text-align: left;
+}
+
+button{
+    width: 0px;
+}
