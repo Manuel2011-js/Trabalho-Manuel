@@ -1,6 +1,8 @@
 *{
     font-family: Arial, Helvetica, sans-serif;
 }
+
+
 header{
     height: 40px;
 }
@@ -11,6 +13,8 @@ img{
     margin-top: -40px;
     height: 150px;
 }
+
+
 
 header>a{
    float: right; 
@@ -23,8 +27,7 @@ header>a{
 }
 
 header>a:hover{
-    background-color: aqua;
-    transition: 0.5s;
+    color: rgb(0, 60, 94);
 }
 
 main{
@@ -36,15 +39,173 @@ main{
     background-position: center;
     background-attachment: scroll;
     background-size: cover;
+    font-size: 25px;
     color: rgb(33, 141, 208);
+    
 }
 
 #TituloDeFundo>h1{
     padding-top: 50px;
+    text-align: left;
+}
+
+#TituloDeFundo{
     margin-left: 200px;
     text-align: left;
 }
 
 button{
-    width: 0px;
+    margin: 10px;
+    width: 200px;
+    height: 50px;
+    border: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: white;
 }
+
+#azul{
+    background: linear-gradient(to top, #004e08, #017301);
+    margin-top: 30px;
+}
+
+#azul:hover{
+    border: 3px solid rgb(19, 170, 9);
+}
+
+#verde:hover{
+    border: 3px solid rgb(15, 92, 105);
+}
+
+.caixa{
+    display: block;
+    display: flexbox;
+    margin: 30px;
+    width: 430px;
+    height: 300px;
+    background-color: #FCF3EA;
+    border-radius: 20px;
+    box-shadow: 1px 8px 20px rgb(143, 140, 140);
+}
+
+.caixa>img{
+    display: flexbox;
+    margin: 20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 100px;
+}
+
+.caixa>h2{
+    margin-top: 80px;
+    margin-right: 50px;
+    float: right; 
+   text-align: right;
+}
+
+.hr{
+    width: 400px;
+}
+
+.divP{
+    margin-left: 50px;
+    color: #502903;
+    font-size: 23px;
+}
+
+#testC{
+    width: 500px;
+}
+
+#divC>a{
+    text-decoration: none;
+}
+
+
+#divC{
+    width: 90%;
+}
+
+
+#LinkT{
+    transition: 1s ease-out;
+}
+
+#LinkT:hover{
+    border: 5px solid #FCF3EA;
+    transform: scale(1);
+    transition: 0.2s;
+    margin-bottom: 0px;
+    margin-left: 20px;
+}
+
+#LinkD{
+    transition: ease-out;
+}
+
+#LinkD:hover{
+    border: 5px solid #DCEEFC;
+    transform: scale(1);
+    transition: 0.2s;
+    margin-left: 20px;
+    margin-bottom: 0px;
+
+}
+
+#LinkB{
+    transition: ease-out;
+}
+
+#LinkB:hover{
+    border: 5px solid #E4E1FD;
+    transform: scale(1);
+    transition: 0.2s;
+    margin-bottom: 0px;
+    margin-left: 25px;
+
+}
+
+#HRPersonalizado{
+    margin: 100px;
+    display: flex;
+}
+
+#HRPersonalizado>hr{
+    width: 400px;
+    height: 0px;
+}
+
+#DivES{
+    width: 430px;
+    height: 330px;
+    border-radius: 10px;
+    margin: 30px;
+    background-color: white;
+    box-shadow: 1px 8px 20px rgb(143, 140, 140);
+}
+
+#DivES>img{
+    border-radius: 10px 10px 0px 0px;
+    width: 430px;
+    height: 320px;
+
+}
+
+#DivES:hover{
+    border: 1px solid #E4E1FD;
+    transform: scale(1.1);
+    transition: 0.2s;
+
+}
+
+#botaoR{
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    width: 350px;
+    background: linear-gradient(to top, #4193B0, #60AABD);
+}
+
